@@ -1,0 +1,31 @@
+# Sanitized scheduled job manifest example
+jobs:
+  - name: update-watchdog
+    trigger: daily
+    mode: script-only
+    output_policy: silent_on_no_change
+    privacy: low
+
+  - name: weekly-health-report
+    trigger: weekly
+    mode: report
+    output_policy: always_report
+    privacy: medium
+
+  - name: safe-backup-check
+    trigger: weekly
+    mode: script-only
+    output_policy: report_success_or_failure
+    privacy: medium
+
+  - name: memory-review
+    trigger: monthly
+    mode: agent-assisted
+    output_policy: recommendations_only
+    privacy: high
+
+  - name: source-ingest-index-refresh
+    trigger: daily
+    mode: script-only
+    output_policy: silent_on_no_change
+    privacy: medium

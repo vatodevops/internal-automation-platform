@@ -1,0 +1,43 @@
+<svg viewBox="0 0 1200 760" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sanitized internal automation platform architecture">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.5"/></pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/></marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#34d399"/></marker>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#22d3ee"/></marker>
+    <style>
+      .label{font:600 14px monospace;fill:#e2e8f0}.sub{font:11px monospace;fill:#94a3b8}.tiny{font:10px monospace;fill:#64748b}.boundary{fill:none;stroke:#334155;stroke-width:1;stroke-dasharray:8 6}.boxbg{fill:#0f172a}.control{fill:#082f49;stroke:#38bdf8;stroke-width:1.5}.agent{fill:#064e3b;stroke:#34d399;stroke-width:1.5}.schedule{fill:#451a03;stroke:#f59e0b;stroke-width:1.5}.knowledge{fill:#422006;stroke:#fbbf24;stroke-width:1.5}.storage{fill:#312e81;stroke:#a78bfa;stroke-width:1.5}.memory{fill:#581c87;stroke:#c084fc;stroke-width:1.5}.worker{fill:#1f2937;stroke:#94a3b8;stroke-width:1.5}.security{fill:#881337;stroke:#fb7185;stroke-width:1.5}.line{stroke:#64748b;stroke-width:1.8;fill:none;marker-end:url(#arrow)}.lineG{stroke:#34d399;stroke-width:1.8;fill:none;marker-end:url(#arrowGreen)}.lineC{stroke:#22d3ee;stroke-width:1.8;fill:none;marker-end:url(#arrowCyan)}
+    </style>
+  </defs>
+  <rect width="1200" height="760" fill="#020617"/><rect width="1200" height="760" fill="url(#grid)" opacity=".45"/>
+  <text x="40" y="48" class="label" style="font-size:24px">Internal Automation Platform</text>
+  <text x="40" y="72" class="sub">Sanitized architecture — personal data, secrets, raw chats and exact infrastructure details excluded.</text>
+
+  <rect x="35" y="100" width="525" height="570" rx="14" class="boundary"/><text x="55" y="124" class="tiny">CONTROL PLANE</text>
+  <rect x="595" y="100" width="570" height="570" rx="14" class="boundary"/><text x="615" y="124" class="tiny">KNOWLEDGE / EXECUTION / OPERATIONS</text>
+
+  <path d="M285 185 C355 185 390 185 450 185" class="lineC"/>
+  <path d="M450 225 C410 280 385 330 365 390" class="line"/>
+  <path d="M520 225 C560 285 605 330 655 390" class="lineG"/>
+  <path d="M520 185 C610 185 690 185 785 185" class="line"/>
+  <path d="M850 225 C850 275 850 315 850 360" class="line"/>
+  <path d="M850 450 C850 495 850 530 850 570" class="lineG"/>
+  <path d="M655 430 C585 430 520 430 445 430" class="line"/>
+  <path d="M940 430 C1000 430 1030 430 1080 430" class="line"/>
+  <path d="M445 470 C500 535 555 580 655 610" class="lineG"/>
+
+  <rect x="75" y="145" width="210" height="80" rx="10" class="boxbg"/><rect x="75" y="145" width="210" height="80" rx="10" class="control"/><text x="112" y="176" class="label">Messaging Gateway</text><text x="104" y="198" class="sub">operator UI • topic boundaries</text>
+  <rect x="450" y="145" width="180" height="80" rx="10" class="boxbg"/><rect x="450" y="145" width="180" height="80" rx="10" class="agent"/><text x="489" y="176" class="label">Orchestrator</text><text x="486" y="198" class="sub">routing • verification</text>
+  <rect x="785" y="145" width="190" height="80" rx="10" class="boxbg"/><rect x="785" y="145" width="190" height="80" rx="10" class="schedule"/><text x="833" y="176" class="label">Scheduler</text><text x="820" y="198" class="sub">health • update • backup</text>
+
+  <rect x="75" y="390" width="190" height="80" rx="10" class="boxbg"/><rect x="75" y="390" width="190" height="80" rx="10" class="worker"/><text x="118" y="421" class="label">Event Hooks</text><text x="106" y="443" class="sub">repo events • webhooks</text>
+  <rect x="305" y="390" width="190" height="80" rx="10" class="boxbg"/><rect x="305" y="390" width="190" height="80" rx="10" class="agent"/><text x="360" y="421" class="label">Skills</text><text x="337" y="443" class="sub">runbooks • procedures</text>
+  <rect x="655" y="390" width="190" height="80" rx="10" class="boxbg"/><rect x="655" y="390" width="190" height="80" rx="10" class="knowledge"/><text x="703" y="421" class="label">Knowledge Base</text><text x="694" y="443" class="sub">notes • decisions • plans</text>
+  <rect x="895" y="390" width="190" height="80" rx="10" class="boxbg"/><rect x="895" y="390" width="190" height="80" rx="10" class="storage"/><text x="944" y="421" class="label">Artifact Store</text><text x="928" y="443" class="sub">media • backups • raw data</text>
+
+  <rect x="655" y="570" width="190" height="80" rx="10" class="boxbg"/><rect x="655" y="570" width="190" height="80" rx="10" class="memory"/><text x="707" y="601" class="label">Context</text><text x="695" y="623" class="sub">memory • search • history</text>
+  <rect x="895" y="570" width="190" height="80" rx="10" class="boxbg"/><rect x="895" y="570" width="190" height="80" rx="10" class="worker"/><text x="939" y="601" class="label">Workers</text><text x="920" y="623" class="sub">coding • research • review</text>
+  <rect x="75" y="570" width="420" height="80" rx="10" class="boxbg"/><rect x="75" y="570" width="420" height="80" rx="10" class="security"/><text x="112" y="601" class="label">Privacy Boundary</text><text x="112" y="623" class="sub">no secrets • no raw chats • no exact infra maps • no personal logs</text>
+
+  <rect x="35" y="700" width="1130" height="35" rx="8" fill="rgba(15,23,42,.75)" stroke="#1e293b"/>
+  <circle cx="60" cy="717" r="5" fill="#38bdf8"/><text x="72" y="721" class="tiny">control</text><circle cx="155" cy="717" r="5" fill="#34d399"/><text x="167" y="721" class="tiny">orchestration</text><circle cx="300" cy="717" r="5" fill="#f59e0b"/><text x="312" y="721" class="tiny">scheduled ops</text><circle cx="445" cy="717" r="5" fill="#fbbf24"/><text x="457" y="721" class="tiny">knowledge</text><circle cx="565" cy="717" r="5" fill="#a78bfa"/><text x="577" y="721" class="tiny">artifacts</text><circle cx="690" cy="717" r="5" fill="#fb7185"/><text x="702" y="721" class="tiny">privacy boundary</text><text x="890" y="721" class="tiny">All details intentionally sanitized for portfolio use.</text>
+</svg>
